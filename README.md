@@ -34,13 +34,4 @@ Experience instant car price predictions right in your browser — no installati
 
 ---
 
-## ⚙️ **Getting Started (Local Setup)**
-
-Follow these steps to set up CarValueAI on your local machine.
-
-### **Prerequisites**
-- 🐍 Python **3.7+**
-- 📦 pip package manager
-- 💻 Git installed
-
 
