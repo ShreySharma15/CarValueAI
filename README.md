@@ -34,4 +34,23 @@ Experience instant car price predictions right in your browser — no installati
 
 ---
 
+## Run locally
 
+From the repository root, use an isolated Python environment:
+
+```sh
+python -m venv .venv
+# Activate .venv for your shell before the following commands.
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
+```
+
+Keep `car_price_model.pkl` and the three `le_*.pkl` encoders beside `app.py`.
+They are required for inference; do not delete them as generated clutter.
+Only load model files from a trusted source. The current requirements are
+unpinned, so model/scikit-learn compatibility must be checked in the chosen
+environment; no dependency upgrade is implied by these instructions.
+
+Training is in `CarValueAI.ipynb` with `car.csv`. Notebook plotting also uses
+Matplotlib and Seaborn, which are not listed in the runtime requirements.
+Model outputs are estimates in lakhs, not validated market valuations.
